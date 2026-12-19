@@ -36,7 +36,7 @@
     <img aLign="center" alt="Spring Boot" src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/>
     <img aLign="center" alt="ZK" src="https://img.shields.io/badge/ZK-blue"/>
     <img aLign="center" alt="Matlab" src="https://img.shields.io/badge/MATLAB-orange-Simulink-white"/>
-    <img aLign="center" alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white"/>
+    <img aLign="center" alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white?style=for-the-badge"/>
     <img aLign="center" alt="Cisco" src="https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=white"/>
     <img aLign="center" alt="Tomcat" src="https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black"/>
     <img aLign="center" alt="Claude" src="https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white"/>
